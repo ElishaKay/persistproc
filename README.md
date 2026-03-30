@@ -102,6 +102,10 @@ The server exposes the following tools:
 
 This list is intentionally short because LLMs perform worse with too many tools, to the point where some IDEs (such as Cursor) have a cap on how many tools you can have.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/irskep-persistproc).
+
 ## Getting started
 
 ### 1. Install `persistproc`
